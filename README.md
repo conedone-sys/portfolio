@@ -124,11 +124,11 @@ git push origin main:gh-pages
 
 ## Fonts
 
-`Perfect DOS VGA 437` by Zeh Fernando, loaded from cdnfonts. If the CDN is
-unavailable the page falls back to `Px437 IBM VGA8`, `Fixedsys` and finally
-the browser's monospace font. To self-host instead, download the `.woff`,
-drop it in `assets/`, and replace the `<link>` in `index.html` with a local
-`@font-face` rule.
+`Perfect DOS VGA 437` by Zeh Fernando, self-hosted from `assets/fonts/`
+(`@font-face` in `assets/style.css`, preloaded in `index.html`). No
+third-party request on first paint. If a woff fails to load the stack falls
+back to `Px437 IBM VGA8`, `Fixedsys` and finally the browser's monospace
+font.
 
 ## License
 

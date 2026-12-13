@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<title>404 - no such file</title>
+<style>
+  @font-face{
+    font-family:'Perfect DOS VGA 437';
+    font-style:normal; font-weight:400; font-display:swap;
+    /* absolute path: a 404 can be served from any nested URL */
+    src:url('/portfolio/assets/fonts/perfect-dos-vga-437.woff') format('woff');
+  }
+  *{ box-sizing:border-box; }
+  html,body{ height:100%; }
+  body{
+    margin:0;
+    padding:clamp(1rem, 4vw, 3rem);
+    background:#000;
+    color:#aaaaaa;
+    font-family:'Perfect DOS VGA 437', 'Fixedsys', 'Courier New', monospace;
+    font-size:clamp(13px, .5vw + 11px, 19px);
+    line-height:1.5;
+    letter-spacing:.02em;
+    text-shadow:-.55px 0 rgba(255,0,70,.30), .55px 0 rgba(0,140,255,.30), 0 0 7px rgba(170,170,170,.30);
+  }
+  .scan{
+    position:fixed; inset:0; pointer-events:none;
+    background-image:repeating-linear-gradient(to bottom,
+      rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px,
+      rgba(0,0,0,.22) 2px, rgba(0,0,0,.22) 3px);
+  }
+  h1{ margin:0 0 1.2em; font-size:1em; font-weight:400; color:#ff5555; }
+  p{ margin:0 0 .8em; }
+  .dim{ color:#6e6e6e; }
+  .ok{ color:#55ff55; }
+  .bright{ color:#ffffff; }
+  ul{ margin:1.4em 0; padding:0; list-style:none; }
+  li{ margin:0 0 .45em; }
+  .k{ display:inline-block; min-width:9ch; color:#55ffff; }
+  a,a:visited{ color:#55ffff; text-decoration:underline; text-underline-offset:.2em; }
+  a:hover{ background:#55ffff; color:#000; text-shadow:none; }
+  .caret{
+    display:inline-block; width:.6em; height:1.05em;
+    margin-bottom:-.15em; background:#ffffff;
+    animation:blink 1.05s steps(1,end) infinite;
+  }
+  @keyframes blink{ 0%,49%{opacity:1} 50%,100%{opacity:0} }
+  @media (prefers-reduced-motion: reduce){ .caret{ animation:none; } }
+</style>
+</head>
+<body>
+<div class="scan"></div>
+
+<h1>[ 404 ] no such file or directory</h1>
+
+<p>the page you asked for is not in the virtual file system.</p>
+<p class="dim">it may have been renamed, or it never existed.</p>
+
+<ul>
+  <li><span class="k">cd /</span><a href="https://conedone-sys.github.io/portfolio/">back to the shell</a></li>
+  <li><span class="k">ls</span><span class="dim">what is actually there</span></li>
+  <li><span class="k">help</span><span class="dim">every command the console knows</span></li>
+</ul>
+
+<p class="ok">[ OK ] reconnect attempted</p>
+<p><span class="bright">guest@portfolio</span><span class="dim">:</span><span style="color:#7a7aff">/</span><span class="bright">$</span> <span class="caret"></span></p>
+
+</body>
+</html>

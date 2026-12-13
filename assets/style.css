@@ -4,6 +4,22 @@
    DOS / FreeBSD console, not a "retro-inspired" web page.
    --------------------------------------------------------------- */
 
+/* self-hosted, so the first paint never waits for a third-party CDN */
+@font-face{
+  font-family:'Perfect DOS VGA 437';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url('fonts/perfect-dos-vga-437.woff') format('woff');
+}
+@font-face{
+  font-family:'Perfect DOS VGA 437 Win';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url('fonts/perfect-dos-vga-437-win.woff') format('woff');
+}
+
 :root{
   --mono: 'Perfect DOS VGA 437', 'Perfect DOS VGA 437 Win', 'Px437 IBM VGA8',
           'IBM VGA8', 'Fixedsys', 'Courier New', monospace;
